@@ -1,6 +1,6 @@
 ## Screenshots
 
-![Home Page](../../tree/main/images/HomePage.png)
+![Home Page](https://github.com/MikeHodges-IT/OrlandoBuildings/tree/main/images/HomePage.png)
 
 The interactive map displays the locations of Orlando's largest buildings and their energy usage. Users can click on each building to view detailed information in a custom Leaflet pop-up. This feature enhances the user experience by providing relevant information about each building in a visually appealing manner.
 
