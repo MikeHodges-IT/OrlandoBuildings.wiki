@@ -1,10 +1,10 @@
 ## Screenshots
 
-![Home Page](images/HomePage.png)
+![Home Page](../images/HomePage.png)
 
 The interactive map displays the locations of Orlando's largest buildings and their energy usage. Users can click on each building to view detailed information in a custom Leaflet pop-up. This feature enhances the user experience by providing relevant information about each building in a visually appealing manner.
 
-![Custom Pop Up](images/CustomPopUp.png)
+![Custom Pop Up](../images/CustomPopUp.png)
 
 The project includes custom Leaflet pop up styles with CSS, which were overwritten to ensure consistency with the city's requirements. This customization not only makes the pop ups visually appealing but also enhances the user experience by providing relevant information about each building when clicked on the interactive map.
 
