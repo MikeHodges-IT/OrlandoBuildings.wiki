@@ -2,8 +2,5 @@
 
 - [Home](Home)
 - [Features](Features)
-- [Installation](Installation)
-- [Usage](Usage)
-- [Contribution](Contribution)
-- [License](License)
+- [Screenshots](Screenshots)
 - [Style Guide](Style-Guide)
