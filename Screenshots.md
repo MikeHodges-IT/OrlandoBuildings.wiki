@@ -8,7 +8,7 @@ The interactive map displays the locations of Orlando's largest buildings and th
 
 The project includes custom Leaflet pop-up styles with CSS, which were overwritten to ensure consistency with the city's requirements. This customization not only makes the pop-ups visually appealing but also enhances the user experience by providing relevant information about each building when clicked on the interactive map.
 
-![Interactive Map](images/Compare.png)
+![Interactive Map](https://github.com/MikeHodges-IT/OrlandoBuildings/blob/main/images/Compare.png)
 
 The side-by-side comparison feature allows users to compare the energy and water usage of different buildings in Orlando. The interactive map displays multiple buildings simultaneously, with each building represented by a marker. When users click on a marker, a custom Leaflet pop-up appears, providing detailed information about the selected building. This feature enables users to easily compare the energy and water usage data of different buildings, facilitating data analysis and decision-making.
 
